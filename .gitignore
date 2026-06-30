@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Experiment tracking (Stage 11, MLflow) ---
+mlruns/
+mlartifacts/
+
+# --- Generated model / large artifacts (keep eda_conclusions.json tracked) ---
+artifacts/*.pkl
+artifacts/*.joblib
+artifacts/*.npy
+artifacts/thresholds.json
+
+# --- Submissions (Stage 14 output) ---
+submissions/
+
+# --- DVC (Stage 15; uncomment when data moves to DVC) ---
+# /data/*.csv
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# --- Keep VS Code shared settings, ignore per-user state ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

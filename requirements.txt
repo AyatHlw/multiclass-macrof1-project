@@ -1,0 +1,47 @@
+# =============================================================================
+# Pinned dependencies
+# -----------------------------------------------------------------------------
+# Pin policy:
+#   * Core scientific stack is hard-pinned (==) for reproducibility: every
+#     reported metric and the data hash are tied to these exact versions.
+#   * Dev tooling (jupyter) is left unpinned on purpose — it does not affect
+#     results and pinning the meta-package causes needless resolver churn.
+#   * Stage-gated libraries are commented out until the stage that needs them,
+#     so a fresh install never pulls a transitive dependency that conflicts
+#     with the pinned scikit-learn (this was the imbalanced-learn risk).
+#
+# Local setup:
+#   python -m venv .venv
+#   source .venv/bin/activate            # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Kaggle:
+#   Kaggle kernels ship their own pinned scientific stack. Do NOT apply this
+#   whole file there. Install only what the kernel lacks for the active stage
+#   (e.g. `pip install imbalanced-learn` at Stage 7). See docs/ARCHITECTURE.md.
+# =============================================================================
+
+# --- Core (versions pinned to the environment the project was verified on) ---
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- Notebook (OPTIONAL dev tool; not required to run Stages 1-3 as scripts) ---
+# `jupyter` is intentionally left out of the default install. On Windows it pulls
+# JupyterLab, whose bundled labextension static files exceed the 260-char MAX_PATH
+# limit and abort the whole `pip install` unless long-path support is enabled
+# (HKLM\...\FileSystem\LongPathsEnabled=1, requires admin). The Stage-2 EDA notebook
+# is the only consumer; the pipeline itself runs as plain scripts. To use it:
+#   * Windows: enable long paths (admin), then `pip install jupyter`; or
+#   * any OS:  `pip install jupyter` into this .venv on demand.
+# jupyter
+
+# --- Stage-gated (uncomment and pin when the stage is implemented) ---
+# imbalanced-learn   # Stage 7  — in-fold SMOTE; pin to a scikit-learn 1.8-compatible release
+# lightgbm           # Stage 8  — gradient-boosted trees
+# mlflow             # Stage 11 — experiment tracking
+# optuna             # Stage 9  — hyperparameter search
+# dvc                # Stage 15 — data/artifact versioning

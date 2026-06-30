@@ -1,0 +1,16 @@
+# Normalize line endings to LF for all text files so artifacts regenerated on
+# Windows (CRLF) do not show up as spurious whole-file diffs. Binary/data files
+# are left untouched.
+* text=auto eol=lf
+
+*.csv   text eol=lf
+*.json  text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.ipynb text eol=lf
+
+# Treat compiled/binary artifacts as binary if they ever get added.
+*.pkl    binary
+*.joblib binary
+*.npy    binary
+*.png    binary

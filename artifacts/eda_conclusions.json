@@ -1,0 +1,431 @@
+{
+  "data_hash": "c110de3bd47d6ddc",
+  "seed": 42,
+  "feature_type_map": {
+    "continuous": [
+      "f1",
+      "f2",
+      "f9",
+      "f10",
+      "f14",
+      "f20"
+    ],
+    "binary": [
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f11",
+      "f12",
+      "f13",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f21"
+    ]
+  },
+  "drop_list": [
+    "f19"
+  ],
+  "drop_reasons": {
+    "f19": "constant in test (cannot affect predictions)"
+  },
+  "model_features": [
+    "f1",
+    "f2",
+    "f9",
+    "f10",
+    "f14",
+    "f20",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f11",
+    "f12",
+    "f13",
+    "f15",
+    "f16",
+    "f17",
+    "f18",
+    "f21"
+  ],
+  "n_duplicate_rows": 57,
+  "imbalance": {
+    "counts": {
+      "class3": 2916,
+      "class2": 191,
+      "class1": 93
+    },
+    "percent": {
+      "class3": 91.125,
+      "class2": 5.969,
+      "class1": 2.906
+    },
+    "majority_class": "class3",
+    "minority_class": "class1"
+  },
+  "signal_ranking_mutual_info": [
+    {
+      "feature": "f10",
+      "mi": 0.28244
+    },
+    {
+      "feature": "f14",
+      "mi": 0.1405
+    },
+    {
+      "feature": "f9",
+      "mi": 0.11368
+    },
+    {
+      "feature": "f2",
+      "mi": 0.09603
+    },
+    {
+      "feature": "f20",
+      "mi": 0.01552
+    },
+    {
+      "feature": "f1",
+      "mi": 0.0154
+    },
+    {
+      "feature": "f12",
+      "mi": 0.00825
+    },
+    {
+      "feature": "f13",
+      "mi": 0.00347
+    },
+    {
+      "feature": "f4",
+      "mi": 0.00142
+    },
+    {
+      "feature": "f6",
+      "mi": 0.0014
+    },
+    {
+      "feature": "f3",
+      "mi": 0.00137
+    },
+    {
+      "feature": "f21",
+      "mi": 0.00126
+    },
+    {
+      "feature": "f17",
+      "mi": 0.00085
+    },
+    {
+      "feature": "f16",
+      "mi": 0.0007
+    },
+    {
+      "feature": "f15",
+      "mi": 0.00047
+    },
+    {
+      "feature": "f8",
+      "mi": 0.00039
+    },
+    {
+      "feature": "f18",
+      "mi": 0.00024
+    },
+    {
+      "feature": "f7",
+      "mi": 0.00015
+    },
+    {
+      "feature": "f5",
+      "mi": 5e-05
+    },
+    {
+      "feature": "f11",
+      "mi": 5e-05
+    }
+  ],
+  "continuous_signal": {
+    "f1": {
+      "kruskal_H": 1.143,
+      "kruskal_p": 0.5646,
+      "class_means": {
+        "class3": 0.51695,
+        "class2": 0.52429,
+        "class1": 0.49871
+      },
+      "inter_class_range": 0.02558
+    },
+    "f2": {
+      "kruskal_H": 196.636,
+      "kruskal_p": 2e-43,
+      "class_means": {
+        "class3": 0.02063,
+        "class2": 0.01746,
+        "class1": 0.00966
+      },
+      "inter_class_range": 0.01097
+    },
+    "f9": {
+      "kruskal_H": 342.906,
+      "kruskal_p": 3.458e-75,
+      "class_means": {
+        "class3": 0.11141,
+        "class2": 0.0916,
+        "class1": 0.03377
+      },
+      "inter_class_range": 0.07764
+    },
+    "f10": {
+      "kruskal_H": 754.617,
+      "kruskal_p": 1.371e-164,
+      "class_means": {
+        "class3": 0.00177,
+        "class2": 0.01395,
+        "class1": 0.09341
+      },
+      "inter_class_range": 0.09164
+    },
+    "f14": {
+      "kruskal_H": 385.668,
+      "kruskal_p": 1.791e-84,
+      "class_means": {
+        "class3": 0.11349,
+        "class2": 0.09212,
+        "class1": 0.03304
+      },
+      "inter_class_range": 0.08045
+    },
+    "f20": {
+      "kruskal_H": 15.518,
+      "kruskal_p": 0.0004269,
+      "class_means": {
+        "class3": 0.09904,
+        "class2": 0.09996,
+        "class1": 0.10375
+      },
+      "inter_class_range": 0.00471
+    }
+  },
+  "binary_signal": {
+    "f3": {
+      "cramers_v": 0.02855,
+      "chi2_p": 0.09988,
+      "min_expected_count": 4.18,
+      "chi2_reliable": false,
+      "positive_rate": 0.045
+    },
+    "f4": {
+      "cramers_v": 0.04546,
+      "chi2_p": 0.01349,
+      "min_expected_count": 28.02,
+      "chi2_reliable": true,
+      "positive_rate": 0.30125
+    },
+    "f5": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.8484,
+      "min_expected_count": 1.37,
+      "chi2_reliable": false,
+      "positive_rate": 0.01469
+    },
+    "f6": {
+      "cramers_v": 0.0334,
+      "chi2_p": 0.06175,
+      "min_expected_count": 3.6,
+      "chi2_reliable": false,
+      "positive_rate": 0.03875
+    },
+    "f7": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.786,
+      "min_expected_count": 0.47,
+      "chi2_reliable": false,
+      "positive_rate": 0.005
+    },
+    "f8": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.5092,
+      "min_expected_count": 1.13,
+      "chi2_reliable": false,
+      "positive_rate": 0.01219
+    },
+    "f11": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.8386,
+      "min_expected_count": 2.35,
+      "chi2_reliable": false,
+      "positive_rate": 0.02531
+    },
+    "f12": {
+      "cramers_v": 0.09265,
+      "chi2_p": 4.01e-07,
+      "min_expected_count": 11.42,
+      "chi2_reliable": true,
+      "positive_rate": 0.12281
+    },
+    "f13": {
+      "cramers_v": 0.09076,
+      "chi2_p": 6.974e-07,
+      "min_expected_count": 5.75,
+      "chi2_reliable": true,
+      "positive_rate": 0.06187
+    },
+    "f15": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.401,
+      "min_expected_count": 1.05,
+      "chi2_reliable": false,
+      "positive_rate": 0.01125
+    },
+    "f16": {
+      "cramers_v": 0.01053,
+      "chi2_p": 0.308,
+      "min_expected_count": 0.7,
+      "chi2_reliable": false,
+      "positive_rate": 0.0075
+    },
+    "f17": {
+      "cramers_v": 0.0186,
+      "chi2_p": 0.2115,
+      "min_expected_count": 1.19,
+      "chi2_reliable": false,
+      "positive_rate": 0.01281
+    },
+    "f18": {
+      "cramers_v": 0.0,
+      "chi2_p": 0.5256,
+      "min_expected_count": 5.52,
+      "chi2_reliable": true,
+      "positive_rate": 0.05937
+    },
+    "f21": {
+      "cramers_v": 0.02649,
+      "chi2_p": 0.1197,
+      "min_expected_count": 1.25,
+      "chi2_reliable": false,
+      "positive_rate": 0.01344
+    }
+  },
+  "drift": {
+    "continuous_ks": {
+      "f1": {
+        "ks_stat": 0.0272,
+        "p_value": 0.1877,
+        "effect": "negligible",
+        "significant": false
+      },
+      "f2": {
+        "ks_stat": 0.2781,
+        "p_value": 2.434e-109,
+        "effect": "large",
+        "significant": true
+      },
+      "f9": {
+        "ks_stat": 0.0934,
+        "p_value": 1.419e-12,
+        "effect": "small",
+        "significant": true
+      },
+      "f10": {
+        "ks_stat": 0.1338,
+        "p_value": 2.339e-25,
+        "effect": "moderate",
+        "significant": true
+      },
+      "f14": {
+        "ks_stat": 0.1516,
+        "p_value": 1.814e-32,
+        "effect": "moderate",
+        "significant": true
+      },
+      "f20": {
+        "ks_stat": 0.1547,
+        "p_value": 8.286e-34,
+        "effect": "moderate",
+        "significant": true
+      }
+    },
+    "binary_rates": {
+      "f3": {
+        "train_rate": 0.045,
+        "test_rate": 0.04656,
+        "abs_diff": 0.00156
+      },
+      "f4": {
+        "train_rate": 0.30125,
+        "test_rate": 0.3025,
+        "abs_diff": 0.00125
+      },
+      "f5": {
+        "train_rate": 0.01469,
+        "test_rate": 0.01906,
+        "abs_diff": 0.00438
+      },
+      "f6": {
+        "train_rate": 0.03875,
+        "test_rate": 0.03719,
+        "abs_diff": 0.00156
+      },
+      "f7": {
+        "train_rate": 0.005,
+        "test_rate": 0.02094,
+        "abs_diff": 0.01594
+      },
+      "f8": {
+        "train_rate": 0.01219,
+        "test_rate": 0.01844,
+        "abs_diff": 0.00625
+      },
+      "f11": {
+        "train_rate": 0.02531,
+        "test_rate": 0.02687,
+        "abs_diff": 0.00156
+      },
+      "f12": {
+        "train_rate": 0.12281,
+        "test_rate": 0.13937,
+        "abs_diff": 0.01656
+      },
+      "f13": {
+        "train_rate": 0.06187,
+        "test_rate": 0.06969,
+        "abs_diff": 0.00781
+      },
+      "f15": {
+        "train_rate": 0.01125,
+        "test_rate": 0.01406,
+        "abs_diff": 0.00281
+      },
+      "f16": {
+        "train_rate": 0.0075,
+        "test_rate": 0.00719,
+        "abs_diff": 0.00031
+      },
+      "f17": {
+        "train_rate": 0.01281,
+        "test_rate": 0.0125,
+        "abs_diff": 0.00031
+      },
+      "f18": {
+        "train_rate": 0.05937,
+        "test_rate": 0.07719,
+        "abs_diff": 0.01781
+      },
+      "f21": {
+        "train_rate": 0.01344,
+        "test_rate": 0.0075,
+        "abs_diff": 0.00594
+      }
+    },
+    "verdict": "moderate+ drift (monitor): f2(KS=0.2781,large), f10(KS=0.1338,moderate), f14(KS=0.1516,moderate), f20(KS=0.1547,moderate)"
+  }
+}
